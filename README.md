@@ -1,26 +1,21 @@
 ## Foundry FundMe 
 
-**About
-**Foundry FundMe is an opensource program written in Solidity**
+# About
 
-It consists of:
-
-## Documentation
-
-https://book.getfoundry.sh/
+**Foundry FundMe is an opensource program written in Solidity It receives >= $5 in ETH which is only withdrawable by the owner of the contract**
 
 ## Usage
 
 ### Build
 
-```shell
-$ forge build
+```
+forge build
 ```
 
 ### Test
 
-```shell
-$ forge test
+```
+forge test
 ```
 
 ### Format
